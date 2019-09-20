@@ -1,4 +1,3 @@
-# Welcome to the DemoCode wiki!
 ## LANGUAGE
 ### JAVA
 #### JPA
