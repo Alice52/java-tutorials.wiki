@@ -1,4 +1,3 @@
-## LANGUAGE
 ### JAVA
 #### [JPA](https://github.com/Alice52/DemoCode/tree/master/db/JPA)
 #### [RABBITMQ](https://github.com/Alice52/DemoCode/tree/master/mq/rabbitmq)
